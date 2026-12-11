@@ -388,6 +388,7 @@
 | awesome-ai4s | 中文资源 | HyperAI 超神经整理的 AI for Science 论文解读合集，覆盖多个学科 | https://github.com/hyperai/awesome-ai4s |
 | Awesome-Scientific-Language-Models | 论文列表 | 科学大语言模型综述配套清单，覆盖数学、物理、化学、生物等学科 | https://github.com/yuzhimanhua/Awesome-Scientific-Language-Models |
 | AIRS | 开源库与综述 | 德州农工大学 DIVE 实验室的 AI for Science 开源库，配套领域综述 | https://github.com/divelab/AIRS |
+| AI Science Tracker | 中文参考 | 提供带原始来源链接的科学问答，说明人工智能在研究中做了什么、结论如何检验及其局限 | https://aisciencetracker.org/zh/ai-science-questions.html |
 | best-of-atomistic-machine-learning | 资源排行 | 按项目质量排名的原子尺度机器学习开源项目清单 | https://github.com/JuDFTteam/best-of-atomistic-machine-learning |
 | papers_for_protein_design_using_DL | 论文列表 | 深度学习蛋白质设计方向的论文清单 | https://github.com/Peldom/papers_for_protein_design_using_DL |
 | DL4Proteins-notebooks | 教程 | 约翰斯·霍普金斯大学 Gray 实验室的蛋白质深度学习 Colab 教程 | https://github.com/Graylab/DL4Proteins-notebooks |
