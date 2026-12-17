@@ -395,6 +395,7 @@
 | HeyGen | HeyGen | ❌ | 商业 AI 数字人视频平台，支持形象克隆、多语言视频翻译与口型同步 | https://www.heygen.com/ |
 | Synthesia | Synthesia | ❌ | 面向企业培训与营销内容的 AI 数字人视频生成平台 | https://www.synthesia.io/ |
 | D-ID | D-ID | ❌ | 照片驱动的 AI 数字人视频与实时对话头像平台 | https://www.d-id.com/ |
+| SpokesX | SpokesX | ❌ | 面向品牌营销的 AI 数字人口播与短视频工作台，集成可复用虚拟演员、双模式创作与发布前审阅 | https://www.spokesx.com/ |
 
 ### AIGC 社区与模型站
 
