@@ -674,6 +674,7 @@
 | BiliNote | ✅ | AI 视频笔记生成工具，可将 B 站、YouTube、抖音等平台视频转为结构化 Markdown 笔记 | https://github.com/JefferyHcool/BiliNote |
 | Descript | ❌ | 以编辑文字稿的方式剪辑音视频，内置 AI 转写、配音与去除口头禅等功能 | https://www.descript.com/ |
 | CapCut | ❌ | 字节跳动旗下视频剪辑工具（剪映国际版），内置自动字幕、AI 配音与智能剪辑 | https://www.capcut.com/ |
+| Magic Hour | ❌ | 浏览器端 AI 视频、图像与音频创作编辑平台，支持图生视频、口型同步与自动字幕，并提供开发者 API 与 SDK | https://magichour.ai/ |
 
 ### 浏览器与桌面助手
 
