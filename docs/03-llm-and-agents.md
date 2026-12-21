@@ -1050,6 +1050,7 @@
 | LlamaCoder | Nutlope | 由一句提示词生成小型 React 应用的开源 Claude Artifacts 替代品 | https://github.com/Nutlope/llamacoder |
 | OpenUI | Weights & Biases | 用自然语言描述界面并实时渲染、迭代的开源 UI 生成工具 | https://github.com/wandb/openui |
 | AI Website Cloner Template | JCodesMore | 借助 Claude Code 等编程智能体一条命令复刻网站页面的开源模板 | https://github.com/JCodesMore/ai-website-cloner-template |
+| A7s Builder | A7s.ai | MIT 开源的 Agent 原生全栈应用生成器，基于 TanStack Start 与 Cloudflare，支持认证、支付与多语言 | https://github.com/A7s-AI/a7s-builder |
 
 ### 规范驱动开发与工作流
 
