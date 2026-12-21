@@ -569,6 +569,7 @@
 | Conduit | Open WebUI 的原生 iOS 与 Android 客户端，也可直连 OpenAI 兼容接口与 Ollama | https://github.com/cogwheel0/conduit |
 | Enchanted | iOS 与 macOS 原生应用，用于连接 Ollama 等私有部署的开源模型 | https://github.com/gluonfield/enchanted |
 | PyGPT | Python 编写的开源桌面 AI 助手，集成对话、Agent、图像生成、语音与文件处理等多种模式 | https://github.com/szczyglis-dev/py-gpt |
+| Nexior | 支持自托管的开源 AI 工作台，在同一界面提供多模型对话、参考图编辑和音视频生成任务 | https://github.com/AceDataCloud/Nexior |
 
 ### AI 搜索
 
