@@ -361,6 +361,7 @@
 | Maxime Labonne Blog | Maxime Labonne | 大模型微调、量化与模型合并等主题的技术文章 | https://mlabonne.github.io/blog/ |
 | Gwern.net | Gwern Branwen | 独立研究者的长文网站，深入探讨规模假说与 AI 发展 | https://gwern.net/ |
 | 宝玉的分享 | 宝玉 | 翻译与解读海外 AI 前沿文章、提示工程与 AI 编程实践的中文博客 | https://baoyu.io/ |
+| Lynx 的技术博客 | 中英双语 AI 工程、大模型实测基准与 140 篇原创深度研究博客，支持 50 篇精简 RSS，配套 410 款 AI 工具导航 lynxflow.co | https://blog.lynxflow.co/ |
 
 ### 中文 AI 媒体
 
