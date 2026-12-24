@@ -475,6 +475,7 @@
 | awesome-mlops | MLOps | MLOps 工具与平台精选清单 | https://github.com/kelvins/awesome-mlops |
 | awesome-local-llm | 本地部署 | 本地运行大模型的平台、工具、实践与资源清单 | https://github.com/rafska/awesome-local-llm |
 | awesome-ai-devtools | AI 开发工具 | AI 驱动的开发者工具精选清单 | https://github.com/jamesmurdza/awesome-ai-devtools |
+| awesome-ai-startups | AI 创业 | 精选独立开发者与小团队打造的 AI 创业产品清单，聚焦自举、种子前与天使轮阶段项目 | https://github.com/nowork-studio/awesome-ai-startups |
 
 ---
 
