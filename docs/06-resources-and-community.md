@@ -250,6 +250,7 @@
 | Together AI | 提供开放模型推理、微调与专用端点的云服务平台 | https://www.together.ai/ |
 | GroqCloud | 基于专用推理硬件提供低延迟开放模型 API | https://console.groq.com/ |
 | Mistral La Plateforme | Mistral AI 官方模型 API、微调与智能体开发平台 | https://console.mistral.ai/ |
+| Muart API | 面向多模态图像、视频与语音生成模型的统一按量付费 API 网关与远程 MCP 服务 | https://muart.ai/ |
 
 ### 中文模型 API
 
