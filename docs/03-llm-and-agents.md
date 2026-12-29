@@ -5,7 +5,7 @@
 <p><strong>大语言模型、多模态与 AIGC、智能体、Agent Skills、MCP 协议与 AI 编程</strong></p>
 
 <!-- stats:start -->
-本板块收录 **6** 个分类 · **50+** 个子类 · **830+** 条资源 · **650+** 个 GitHub 开源项目
+本板块收录 **6** 个分类 · **50+** 个子类 · **830+** 条资源 · **660+** 个 GitHub 开源项目
 <!-- stats:end -->
 
 **[🏠 返回首页](../README.md) · [📖 总目录](../README.md#-目录) · [🌐 在线浏览本板块](https://ysgstudyhards.github.io/Awesome-AI/#part-3)**
@@ -903,6 +903,7 @@
 | AntV MCP Chart | AntV 出品的可视化 MCP Server 与技能，支持 25 种以上图表，用于图表生成与数据分析 | https://github.com/antvis/mcp-server-chart |
 | IDA Pro MCP | 通过 MCP 连接 IDA Pro 与大模型的 AI 逆向工程助手 | https://github.com/mrexodia/ida-pro-mcp |
 | GhidraMCP | 让大模型通过 MCP 调用 Ghidra 进行二进制逆向分析的 MCP Server | https://github.com/LaurieWired/GhidraMCP |
+| Health Vietnam MCP | 免鉴权医疗健康 Remote MCP 与 5 个 SKILL.md 技能包，含 37 个临床计算器与 15 语言 CC BY 4.0 科普目录（非诊断用途） | https://github.com/healthvietnam/healthvietnam.com |
 
 ### MCP 市场与目录
 
