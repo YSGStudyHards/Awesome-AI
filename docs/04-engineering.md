@@ -702,6 +702,7 @@
 | GPT Store | OpenAI 官方的 GPTs 商店，可浏览与使用社区构建的定制 ChatGPT | https://chatgpt.com/gpts |
 | Hugging Face Spaces | Hugging Face 的 AI 应用托管与展示平台，可在线体验大量开源模型 Demo | https://huggingface.co/spaces |
 | AI Valley | 按类别收录 AI 产品与开发工具的 AI 工具目录站 | https://aivalley.ai/ |
+| TiorAI | 英文 AI 工具目录站，提供工具对比、提示词库与 AI 术语表，无需注册即可浏览 | https://tiorai.com/ |
 
 <!-- parts:end -->
 
