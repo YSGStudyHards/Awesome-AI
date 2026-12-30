@@ -253,7 +253,14 @@
     if (main.contains(el)) jumpTo(el); else el.scrollIntoView({ behavior: 'smooth', block: 'start' });
     history.pushState(null, '', href);
   });
-  window.addEventListener('popstate', () => { const el = targetOf(location.hash); if (el) jumpTo(el); });
+  window.addEventListener('popstate', () => {
+    clearTimeout(debounce);
+    q.value = new URLSearchParams(location.search).get('q') || '';
+    state.query = q.value;
+    apply(false);
+    const el = targetOf(location.hash);
+    if (el && !el.closest('[hidden]')) jumpTo(el);
+  });
 
   /* ---------- 随机发现 ---------- */
   $('#randomBtn').addEventListener('click', () => {

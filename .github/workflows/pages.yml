@@ -33,6 +33,11 @@ jobs:
         with:
           node-version: 24
 
+      - name: 生成目录并校验清单格式
+        run: |
+          node scripts/build-site.mjs --toc
+          node scripts/build-site.mjs --check
+
       - name: 构建站点
         run: node scripts/build-site.mjs
         env:

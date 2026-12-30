@@ -572,7 +572,7 @@ function renderNav(doc) {
 }
 
 function renderOverview(doc) {
-  return doc.parts.map((p) => `<div class="ov-part"><div class="ov-part-title"><span>${esc(p.emoji)}</span>${esc(p.title)}</div><div class="ov-grid">${p.sections.map((s) => `<a class="ov-tile" href="#${esc(s.id)}"><span class="ov-emoji">${esc(s.emoji)}</span><span class="ov-name">${esc(s.title)}</span><span class="ov-count">${s.count || '路线'}</span></a>`).join('')}</div></div>`).join('');
+  return doc.parts.map((p) => `<div class="ov-part"><div class="ov-part-title"><span>${esc(p.emoji)}</span>${esc(p.title)}</div><div class="ov-grid">${p.sections.map((s) => `<a class="ov-tile" href="#${esc(s.id)}"><span class="ov-emoji">${esc(s.emoji)}</span><span class="ov-name">${esc(s.title)}</span><span class="ov-count">${s.count || (s.subs.some((sb) => sb.tables.some((t) => t.kind === 'plain')) ? '路线' : '0')}</span></a>`).join('')}</div></div>`).join('');
 }
 
 const today = () => new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10);
@@ -589,7 +589,7 @@ async function build(doc) {
         for (const t of sb.tables) {
           if (t.kind !== 'resources') continue;
           sb.count += t.items.length;
-          for (const it of t.items) { const r = ghRepo(it.url); if (r) repos.add(r); }
+          for (const it of t.items) { const r = ghRepo(it.url); if (r) repos.add(r.toLowerCase()); }
         }
         s.count += sb.count;
       }
@@ -607,13 +607,16 @@ async function build(doc) {
   } else {
     console.log('未设置 GITHUB_TOKEN，跳过 Star 数据获取');
   }
-  let totalStars = 0;
+  const knownRepos = [...repos].filter((r) => meta.has(r));
+  const totalStars = knownRepos.reduce((sum, r) => sum + meta.get(r).stargazerCount, 0);
+  if (token && !process.env.NO_STARS && knownRepos.length < repos.size) {
+    console.warn(`  ! ${repos.size - knownRepos.length} 个项目的 Star 数据不可用`);
+  }
   for (const p of doc.parts) for (const s of p.sections) for (const sb of s.subs) for (const t of sb.tables) {
     if (t.kind !== 'resources') continue;
     for (const it of t.items) {
       const r = ghRepo(it.url);
       it.meta = r ? meta.get(r.toLowerCase()) : undefined;
-      if (it.meta) totalStars += it.meta.stargazerCount;
     }
   }
   const repoStars = meta.get(REPO.toLowerCase())?.stargazerCount;
@@ -630,7 +633,9 @@ async function build(doc) {
     [thousands(st.subs), '子类'],
     [thousands(st.items), '精选资源'],
     [thousands(st.github), 'GitHub 项目'],
-    ...(totalStars ? [[fmtNum(totalStars), '项目累计 Star']] : []),
+    ...(token && !process.env.NO_STARS && repos.size
+      ? [[knownRepos.length ? fmtNum(totalStars) : '—', knownRepos.length === repos.size ? '项目累计 Star' : `项目 Star（${knownRepos.length}/${repos.size}）`]]
+      : []),
   ].map(([n, l]) => `<div class="stat"><b>${n}</b><span>${l}</span></div>`).join('');
   const jsonld = JSON.stringify({
     '@context': 'https://schema.org',

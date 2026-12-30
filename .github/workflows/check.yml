@@ -31,8 +31,13 @@ jobs:
         with:
           node-version: 24
 
-      - name: 校验清单格式与链接
-        run: node scripts/build-site.mjs --check
+      - name: 生成目录并校验清单格式与链接
+        run: |
+          node scripts/build-site.mjs --toc
+          node scripts/build-site.mjs --check
+
+      - name: 验证站点统计
+        run: node --test scripts/build-site.test.mjs
 
       - name: 试构建站点
         run: node scripts/build-site.mjs

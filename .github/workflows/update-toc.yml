@@ -1,0 +1,51 @@
+name: 更新目录与统计
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - docs/**
+      - scripts/build-site.mjs
+      - .github/workflows/update-toc.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: update-toc
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          token: ${{ secrets.TOC_PR_TOKEN || github.token }}
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: 生成并校验目录
+        run: |
+          node scripts/build-site.mjs --toc
+          node scripts/build-site.mjs --check
+
+      - name: 创建或更新目录 PR
+        uses: peter-evans/create-pull-request@22a9089034f40e5a961c8808d113e2c98fb63676 # v7
+        with:
+          token: ${{ secrets.TOC_PR_TOKEN || github.token }}
+          branch: automation/update-toc
+          base: main
+          add-paths: |
+            README.md
+            docs/*.md
+          commit-message: "docs: 更新目录与统计"
+          title: "docs: 更新目录与统计"
+          body: "根据最新清单自动生成目录和统计数据。"
+          delete-branch: true

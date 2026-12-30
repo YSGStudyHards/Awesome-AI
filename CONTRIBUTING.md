@@ -56,7 +56,7 @@
 # 校验格式：裸链接、重复链接、列数、描述等（CI 会执行同样的检查）
 node scripts/build-site.mjs --check
 
-# 新增或调整了分类后，重新生成 README 与各板块文件中的目录与统计数据
+# 可选：本地重新生成 README 与各板块文件中的目录与统计数据
 node scripts/build-site.mjs --toc
 
 # 可选：本地预览站点（生成到 _site/ 目录）
@@ -75,11 +75,15 @@ python3 -m http.server 8000 --directory _site
 3. 打开 **Actions → 部署 GitHub Pages → Run workflow**，选择 `main` 并运行；如果已有失败记录，也可以选择 **Re-run all jobs**。
 4. 部署成功后，从 `deploy` 作业的 `github-pages` 环境链接访问站点。
 
-工作流先构建并上传 `_site/` 产物，再在部署作业中检查 Pages 配置并发布。后续推送到 `main` 的相关文件变更以及每周定时任务会自动更新站点。
+工作流先校验清单，再构建并上传 `_site/` 产物，最后在部署作业中检查 Pages 配置并发布。后续推送到 `main` 的相关文件变更以及每周定时任务会自动更新站点。首页总数、各分类数量和搜索框数量均在构建时根据清单计算，无需手动修改；项目 Star 数据在构建时刷新。清单格式错误会阻止部署，请根据工作流日志修正后重新提交。
+
+新增或调整分类后，CI 和 Pages 构建会先生成临时目录，再校验和构建；`更新目录与统计` 工作流会在 `main` 上的清单变更后自动创建或更新一个 PR，同步 README 与板块文件中的目录和统计。使用默认 `GITHUB_TOKEN` 时，管理员需在 **Settings → Actions → General → Workflow permissions** 启用 **Allow GitHub Actions to create and approve pull requests**；该选项不可用时请检查组织策略。默认令牌创建或更新的 PR 所触发的检查需要人工批准；如需自动运行，可将仅有本仓库 Contents 和 Pull requests 写权限的细粒度令牌配置为仓库密钥 `TOC_PR_TOKEN`，并按仓库策略管理及轮换该令牌。
 
 如果 `actions/configure-pages` 报 `Get Pages site failed` / `HttpError: Not Found`，通常是尚未完成上述初始化；这不是站点构建脚本出错。请先确认 Pages 已启用且 Source 为 GitHub Actions，再重新运行。若设置正确但仍失败，请检查 Actions 权限、仓库或组织的 Pages 策略及具体错误日志。
 
 工作流中的 `pages: write` 和 `id-token: write` 用于部署，不能让默认 `GITHUB_TOKEN` 首次启用 Pages。不要仅添加 `enablement: true`：该选项需要另行提供具有相应权限的 PAT 或 GitHub App 令牌。本项目采用管理员在设置页面一次性启用的方式，不需要新增密钥。
+
+外部贡献者的 PR 工作流是否需要审批由仓库 **Settings → Actions → General → Approval for running fork pull request workflows from contributors** 控制，不由工作流文件决定。公开仓库可选择仅审批首次贡献且刚加入 GitHub 的用户，但无法通过此设置取消所有外部贡献者审批；放宽限制会增加滥用 Actions 计算资源的风险。Pages 部署环境的审批则另由 **Settings → Environments → github-pages** 控制。
 
 ## 🚀 提交流程
 
@@ -100,5 +104,6 @@ python3 -m http.server 8000 --directory _site
 | `site/template.html`、`site/assets/` | 站点页面模板、样式与交互脚本 |
 | `.github/workflows/pages.yml` | 推送到 `main` 后自动构建并部署 GitHub Pages，每周自动刷新 Star 数据 |
 | `.github/workflows/check.yml` | 在 Pull Request 中自动校验清单格式 |
+| `.github/workflows/update-toc.yml` | 清单变更后自动创建或更新目录与统计 PR |
 
 再次感谢你的贡献 ❤️
