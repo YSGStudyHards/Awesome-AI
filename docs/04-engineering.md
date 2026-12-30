@@ -249,6 +249,7 @@
 | Prompt Engineering Guide GitHub | DAIR.AI 维护的提示工程指南源码、课程与研究资料合集 | https://github.com/dair-ai/Prompt-Engineering-Guide |
 | OpenAI Cookbook | OpenAI 官方示例集合，涵盖提示模式、工具调用与结构化输出 | https://github.com/openai/openai-cookbook |
 | Claude Cookbooks | Anthropic 官方代码示例与提示模式，覆盖分类、检索和工具使用 | https://github.com/anthropics/claude-cookbooks |
+| DSH Explore | 为游戏、三维场景和看板提供可编辑的提示词模板与可试玩案例 | https://dshapp.ai/templates |
 
 ### 提示编程与优化
 
