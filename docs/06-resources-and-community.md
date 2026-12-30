@@ -443,6 +443,7 @@
 | awesome-mcp-servers | 按类别整理的 MCP 服务器精选清单，覆盖数据库、浏览器与开发工具等 | https://github.com/punkpeye/awesome-mcp-servers |
 | awesome-claude-code | Claude Code 的命令、Hooks、子代理、工作流与周边工具精选清单 | https://github.com/hesreallyhim/awesome-claude-code |
 | awesome-cursorrules | Cursor 编辑器 .cursorrules 规则文件的社区合集 | https://github.com/PatrickJS/awesome-cursorrules |
+| Collective AI Tools | 开源 AI 工具与 MCP 服务器索引，提供价格、API 与免费额度等详情 | https://collectiveai.tools |
 
 ### 领域专题 Awesome 列表
 
