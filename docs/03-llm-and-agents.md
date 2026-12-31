@@ -896,6 +896,7 @@
 | GitMCP | 为任意 GitHub 项目提供免费远程 MCP Server，让 Agent 读取最新文档以减少幻觉 | https://github.com/idosal/git-mcp |
 | Desktop Commander | 为 Claude 等 Agent 提供终端控制、文件搜索与差异化编辑能力的 MCP Server | https://github.com/wonderwhy-er/DesktopCommanderMCP |
 | Chrome MCP Server | 基于 Chrome 扩展的 MCP Server，让 AI 助手直接操作日常使用的浏览器 | https://github.com/hangwin/mcp-chrome |
+| AI K-Stock Data | 免费免密钥的韩国股市远程 MCP 服务，提供 T+1 收盘价、DART 公告接收时间与财报数据（非商用） | https://github.com/na77tech-creator/aikstockdata |
 | Windows-MCP | 面向 Windows 的 Computer Use MCP Server，让 Agent 操作桌面与应用 | https://github.com/CursorTouch/Windows-MCP |
 | Mobile MCP | 让 Agent 在模拟器与真机上操作 iOS 和 Android 应用的 MCP Server | https://github.com/mobile-next/mobile-mcp |
 | Figma Context MCP | 将 Figma 设计稿布局信息提供给 Cursor 等编码 Agent，辅助设计稿转代码 | https://github.com/GLips/Figma-Context-MCP |
