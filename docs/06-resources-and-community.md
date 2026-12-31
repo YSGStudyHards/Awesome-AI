@@ -251,6 +251,7 @@
 | GroqCloud | 基于专用推理硬件提供低延迟开放模型 API | https://console.groq.com/ |
 | Mistral La Plateforme | Mistral AI 官方模型 API、微调与智能体开发平台 | https://console.mistral.ai/ |
 | Muart API | 面向多模态图像、视频与语音生成模型的统一按量付费 API 网关与远程 MCP 服务 | https://muart.ai/ |
+| MartLLM | 一个密钥调用视频、图片、音乐、语音与文本模型的预付费按量 API，兼容 OpenAI 接口并提供远程 MCP 服务 | https://martllm.com/?ref=agent:ysg-awesome-ai |
 
 ### 中文模型 API
 
