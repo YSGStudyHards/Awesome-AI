@@ -704,6 +704,7 @@
 | Hugging Face Spaces | Hugging Face 的 AI 应用托管与展示平台，可在线体验大量开源模型 Demo | https://huggingface.co/spaces |
 | AI Valley | 按类别收录 AI 产品与开发工具的 AI 工具目录站 | https://aivalley.ai/ |
 | TiorAI | 英文 AI 工具目录站，提供工具对比、提示词库与 AI 术语表，无需注册即可浏览 | https://tiorai.com/ |
+| AI Agency Search | 按服务类型、城市与行业检索 AI 服务商的英文目录站，支持自然语言搜索，无需注册即可使用 | https://aiagencysearch.com/ |
 
 <!-- parts:end -->
 
