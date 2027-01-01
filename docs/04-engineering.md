@@ -169,6 +169,7 @@
 | RAGatouille | 让 ColBERT 等后期交互检索模型易于在 RAG 管道中使用与训练的库 | https://github.com/AnswerDotAI/RAGatouille |
 | ColPali | 基于视觉语言模型的文档检索方法，直接对页面图像编码，免去 OCR 与版面解析 | https://github.com/illuin-tech/colpali |
 | rerankers | 轻量统一的重排序 API 库，一套接口调用各类 Cross-Encoder 与 LLM 重排模型 | https://github.com/AnswerDotAI/rerankers |
+| Veselo AI | 统一多模态 AI API 网关（304 个实时模型，含文本 LLM、Embedding、Rerank、视频、图像、TTS/音乐与 STT），兼容 OpenAI/Anthropic 并提供 OAuth 2.1 远程 MCP 与 MIT SDK | https://github.com/KOLAYDER69/veselo-ai |
 | Model2Vec | 将句向量模型蒸馏为静态向量模型的工具，模型体积小、推理速度快 | https://github.com/MinishLab/model2vec |
 | LLM2Vec | 将仅解码器 LLM 转换为文本编码器的方法与代码，可获得高质量文本向量 | https://github.com/McGill-NLP/llm2vec |
 | RAG-Retrieval | 统一的 RAG 检索模型微调框架，支持 Embedding、ColBERT 与 Reranker 的训练与推理 | https://github.com/NovaSearch-Team/RAG-Retrieval |
